@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BookNest — Your Online Shelf</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">BookNest</h1>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Genres</a></li>
+          <li><a href="#">My Shelf</a></li>
+          <li><a href="#">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Find your next favorite book</h2>
+      <form class="search-form" role="search" aria-label="Search books">
+        <input type="search" placeholder="Search by title, author or ISBN" aria-label="Search books" />
+        <button type="submit">Search</button>
+      </form>
+    </section>
+
+    <div class="layout">
+      <aside class="filters" aria-label="Filters">
+        <h3>Genres</h3>
+        <ul class="genre-list" role="list">
+          <li><button class="chip">All</button></li>
+          <li><button class="chip">Fiction</button></li>
+          <li><button class="chip">Sci-Fi</button></li>
+          <li><button class="chip">Self-help</button></li>
+          <li><button class="chip">Business</button></li>
+        </ul>
+
+        <h3>Sort</h3>
+        <select aria-label="Sort books">
+          <option value="popular">Most popular</option>
+          <option value="new">Newest</option>
+          <option value="rating">Top rated</option>
+        </select>
+      </aside>
+
+      <section class="books" aria-live="polite">
+        <h3>Books</h3>
+        <div class="book-grid">
+          <!-- Book card (copy / modify as many as you like) -->
+          <article class="book-card">
+            <img src="https://picsum.photos/200/300?random=1" alt="Book cover — The Example Book" />
+            <div class="book-info">
+              <h4 class="book-title">The Example Book</h4>
+              <p class="book-author">by A. Writer</p>
+              <p class="book-rating">★★★★☆ <span class="rating-count">(120)</span></p>
+              <button class="btn">Add to shelf</button>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <img src="https://picsum.photos/200/300?random=2" alt="Book cover — Another Book" />
+            <div class="book-info">
+              <h4 class="book-title">Another Book</h4>
+              <p class="book-author">by B. Author</p>
+              <p class="book-rating">★★★☆☆ <span class="rating-count">(46)</span></p>
+              <button class="btn">Add to shelf</button>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <img src="https://picsum.photos/200/300?random=3" alt="Book cover — Adventure Tales" />
+            <div class="book-info">
+              <h4 class="book-title">Adventure Tales</h4>
+              <p class="book-author">by C. Storyteller</p>
+              <p class="book-rating">★★★★★ <span class="rating-count">(540)</span></p>
+              <button class="btn">Add to shelf</button>
+            </div>
+          </article>
+
+          <!-- add more cards as needed -->
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Made with ♥ by you — BookNest</p>
+    </div>
+  </footer>
+</body>
+</html>
